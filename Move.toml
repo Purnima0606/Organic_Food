@@ -1,0 +1,15 @@
+[package]
+name = "Organic_Food"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0x6eb0daf07b9d8433671955fba80475f73851c7b5e23fe36aada4b305d65a6003"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
